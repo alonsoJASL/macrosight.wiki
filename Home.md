@@ -6,7 +6,7 @@ This code is based on the [phagosight](https://github.com/phagosight/phagosight)
 software, but modules for the analysis of overlapping cells within a video sequence
 have been added.
 
-## Quick start - Installation
+## Installation
 To clone this repository use the following command:
 ```bash
 git clone https://github.com/alonsoJASL/macrosight/
@@ -53,22 +53,9 @@ Macrosight is an ongoing project at an early stage. We welcome all feedback and
 comments in the [issues](https://github.com/alonsoJASL/macrosight/issues)
 page.
 
-## Log files
-The log files kept for this package are not written for a full explanation, but
-rather as a way to keep track of the developments made. So if there is some
-problem with it, just ask me! The log files can be read in the following order:
-+ [Shape analysis log](./md-logs/shapeanalysis-log.md)
-+ [Single cell following log](./md-logs/shapeanalysis-singlecell.md), a
-previous step from   __shape evolution__.
-+ [Shape evolution](./md-logs/shapeevolution-log.md) **CURRENTLY under development**.
-Some of the images present can be hard to see, but the MATLAB fig or EPS files are
-present in the [`figs` folder](./figs).
-+ (Original development, then switched approach to **shape evolution**)
-[SOM shape evolution log](./md-logs/shapeandsom-log.md). This is not finalised.
-
 Also, please notice that this research is ongoing, so bugs are likely to appear.
 Some of the functions might not be present, because they are part of another package
-that has not been uploaded.
+that has not been uploaded or linked to macrosight.
 If you are thinking of using our code, please feel free to submit any issues to the
 [issues page](https://github.com/alonsoJASL/macrosight/issues), so that small bugs are
 dealt with.
