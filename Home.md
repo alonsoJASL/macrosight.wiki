@@ -6,10 +6,7 @@ This code is based on the [phagosight](https://github.com/phagosight/phagosight)
 software, but modules for the analysis of overlapping cells within a video sequence
 have been added.
 
-## Quick start
-A brief summary to start the analysis as quickly as possible.
-
-### Installation
+## Quick start - Installation
 To clone this repository use the following command:
 ```bash
 git clone https://github.com/alonsoJASL/macrosight/
@@ -37,8 +34,8 @@ identifier.
 
 Functionalities will soon be included to prepare the data automatically.
 
-### Quick start guide
-Macrosight takes images storede in a hard drive, and saves the output to other
+## Quick start guide
+Macrosight takes images stored in a hard drive, and saves the output to other
 folders following a specific naming scheme.
 
 For **segmentation**, see the file [`preinit_segmentation.m`](../preinit_segmentation.m).
