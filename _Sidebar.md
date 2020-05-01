@@ -1,7 +1,7 @@
 ### Table of contents
 + [Home](./Home)
 + Functions
-  + [myregionprops](api/fn-myregionprops)
+  + [myregionprops](api/fn-myregionprops.md)
   + [searchClumpOnFrame](api/fn-searchClumpOnFrame-log)
   + [tablecompressing](api/fn-tablecompressing-log)
 + Scripts
