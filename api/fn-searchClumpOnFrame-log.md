@@ -15,13 +15,13 @@ The user calls the function:
 ```
 Which will prompt an instruction window:
 
-![instruction-prompt](../figs/searchclump-instr.png)
+![instruction-prompt](https://github.com/alonsoJASL/macrosight/wiki/searchclump-instr.png)
 
 The program loads the frame `fr` specified from `handles.dataLa`, and using the
 `clumphandles.overlappingClumps` variable, it displays the available clumps in
 the frame, which the user can click on (the function uses `ginput`).
 
-![available-clumps](../figs/searchclump-available.png)
+![available-clumps](https://github.com/alonsoJASL/macrosight/wiki/searchclump-available.png)
 
 In this example, the output would be `clumpcode=uint64(8002)` and
 `nucleionclump=[7;8]`.
