@@ -1,11 +1,11 @@
 ### Table of contents
 + [Home](./Home)
 + Functions
-  + [myregionprops](./api/fn-myregionprops)
-  + [searchClumpOnFrame](./api/fn-searchClumpOnFrame)
-  + [tablecompressing](./api/fn-tablecompressing)
+  + [myregionprops](https://github.com/alonsoJASL/macrosight/wiki/fn-myregionprops)
+  + [searchClumpOnFrame](https://github.com/alonsoJASL/macrosight/wiki/fn-searchClumpOnFrame)
+  + [tablecompressing](https://github.com/alonsoJASL/macrosight/wiki/fn-tablecompressing)
 + Scripts
-  + [Shape evolution](./api/fn-singleanalysis)
-  + [Contact interactions](./api/fn-movementinteractions)
+  + [Shape evolution](https://github.com/alonsoJASL/macrosight/wiki/fn-singleanalysis)
+  + [Contact interactions](https://github.com/alonsoJASL/macrosight/wiki/fn-movementinteractions)
 + Developer log
-  + [Shape evolution](./logs/fn-shapeevolution-log)
+  + [Shape evolution](https://github.com/alonsoJASL/macrosight/wiki/fn-∫shapeevolution-log)
