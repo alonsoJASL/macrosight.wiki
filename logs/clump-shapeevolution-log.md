@@ -59,7 +59,7 @@ In this example, the known frame `knownfr` and the unknown frame `ukfr`
 are `10` frames apart. The shapes in the known frames (dark blue) look
 different, especially in the cell that is below. Therefore, the output
 by the active contours is much worse in that cell (MAGENTA).
-![both-cells-preliminary](../figs/cl11010-trALL-jx10.png)
+![both-cells-preliminary](figs/cl11010-trALL-jx10.png)
 The parameters of this experiment for both cell shapes are displayed in the
 table below. Experimentation and tweaking of the method is ongoing.
 
@@ -68,5 +68,5 @@ table below. Experimentation and tweaking of the method is ongoing.
 |Chan-Vese|100.00|2.00|-0.1|
 
 An example of an **easy clump**
-![easy-af-clump](../figs/cl8007005-ALL-easyclumps.png)
+![easy-af-clump](figs/cl8007005-ALL-easyclumps.png)
 ## Steps to follow two cells within a clump.

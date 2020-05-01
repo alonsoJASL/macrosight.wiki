@@ -41,9 +41,9 @@ points.
 
 Some results were found, the `.gif` files appear below
 ###### Frames `28:300`
-![frames28to300](../figs/clump2-frames28to300.gif)
+![frames28to300](figs/clump2-frames28to300.gif)
 ###### Frames `202:300`
-![frames202to300](../figs/clump2-frames202to300.gif)
+![frames202to300](figs/clump2-frames202to300.gif)
 
 The method is able to cope with the following of the cell, but
 1. Segmentation errors are passed on between frames and only in specific
@@ -130,14 +130,14 @@ were done in order to get a sense
 |method|iter|smoothf|contractionbias|erodenum|
 |:---:|:---:|:---:|:---:|:---:|
 |Chan-Vese|200.00|1.00|-0.25|5.00|
-![shrinking-init](../figs/clump2-fr43-growing-init.png) ![shrinking-res](../figs/clump2-fr43-growing-fin.png)
+![shrinking-init](figs/clump2-fr43-growing-init.png) ![shrinking-res](figs/clump2-fr43-growing-fin.png)
 
 **Shrinking**
 
 |method|iter|smoothf|contractionbias|erodenum|
 |:---:|:---:|:---:|:---:|:---:|
 |Chan-Vese|100.00|1.25|0.10|5.00|
-![shrinking-init](../figs/clump2-fr43-shrinking-init.png) ![shrinking-res](../figs/clump2-fr43-shrinking-fin.png)
+![shrinking-init](figs/clump2-fr43-shrinking-init.png) ![shrinking-res](figs/clump2-fr43-shrinking-fin.png)
 
 These parameters may need to be changed when addressing clumps.
 
@@ -147,19 +147,19 @@ the size (Area) of the new frame is compared with the previous size. A
 large change results in the adjustment of the
 
 **An example of size correction.**
-![eg1-correction](../figs/cl2-frames28to140-areactrl-eg1.png)
+![eg1-correction](figs/cl2-frames28to140-areactrl-eg1.png)
 
 **Right before a clump.**
-![eg2-prevclump](../figs/cl2-frames28to140-areactrl-eg2.png)
+![eg2-prevclump](figs/cl2-frames28to140-areactrl-eg2.png)
 
 **A clump confusion.**
-![eg3-postclump](../figs/cl2-frames28to140-areactrl-eg3.png)
+![eg3-postclump](figs/cl2-frames28to140-areactrl-eg3.png)
 
 **A bigger confusion.**
-![eg4-greatconfusion](../figs/cl2-frames28to140-areactrl-eg4.png)
+![eg4-greatconfusion](figs/cl2-frames28to140-areactrl-eg4.png)
 
 **A loss of the original cell because of the confusion.**
-![eg5-completeloss](../figs/cl2-frames28to140-areactrl-eg5.png)
+![eg5-completeloss](figs/cl2-frames28to140-areactrl-eg5.png)
 
 ###### Some area measurements
-![area-measurements](../figs/cl2-frames28to140-areactrl-measurements.png)
+![area-measurements](figs/cl2-frames28to140-areactrl-measurements.png)

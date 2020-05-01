@@ -35,7 +35,7 @@ non-overlapping tracks.
 The previous workflow was run on all images from the dataset. Individual
 changes can be found on single tracks, as shown in the figure  below.
 
-![example-track29](../figs/track29-fr92to110-measurements.png)
+![example-track29](figs/track29-fr92to110-measurements.png)
 
 The program is able to analyse each cell's shape changes in time. The frame
 updates in step **6.**, there are two possible ways the active contours
@@ -56,7 +56,7 @@ This is explained in log files
 |    Smooth factor |   1.5  |
 | Contraction bias |  -0.1  |
 
-![area-ctrl-full](../figs/singlecells-nothing-full.gif)
+![area-ctrl-full](figs/singlecells-nothing-full.gif)
 
 
 ### II. Area control
@@ -71,25 +71,25 @@ _Shrink_ or _Normal_.
 |    Smooth factor |  1.25  |   1   |   1.5  |
 | Contraction bias |   0.1  | -0.25 |  -0.1  |
 
-![area-ctrl-full](../figs/singlecells-ac-full.gif)
+![area-ctrl-full](figs/singlecells-ac-full.gif)
 
 ## Single track - Experiments and Shape analysis
 Traditionally,
 
-![example-track8](../figs/eg-lab8-ACOPTIONS-results.png)
+![example-track8](figs/eg-lab8-ACOPTIONS-results.png)
 
 ### Some new measurements
 The measurement for circularity seemed noisy and non helpful. The
 Orientation was preferred, because it could lead to findings with the
 
-![example-orientation-8](../figs/track8-allframes-measurements.png)
+![example-orientation-8](figs/track8-allframes-measurements.png)
 
 ## Corner detection
 Using the [anglegram](https://github.com/alonsoJASL/matlab.anglegram)
 matrix, the shape can be analysed and find the corners. Synthetic data
 was used to test the corner detection. An example below:
 
-![test-corners](../figs/test-corners.png)
+![test-corners](figs/test-corners.png)
 
 From the 700 test images, around 90% of the cases were correctly
 predicted.
@@ -100,10 +100,10 @@ spanning in some interesting frames where `Orientation` and the
 `aspectRatio` variables have interesting behaviour.
 
 ###### tr8-290to330
-![example-tr8-290to330](../figs/track8-fr290to330-measurements.png)
+![example-tr8-290to330](figs/track8-fr290to330-measurements.png)
 
 ###### tr8-365to395
-![example-tr8-365to395](../figs/track8-fr365to395-measurements.png)
+![example-tr8-365to395](figs/track8-fr365to395-measurements.png)
 
 ###### tr8-420to470
-![example-tr8-420to470](../figs/track8-fr420to470-measurements.png)
+![example-tr8-420to470](figs/track8-fr420to470-measurements.png)

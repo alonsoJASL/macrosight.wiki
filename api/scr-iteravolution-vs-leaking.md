@@ -10,7 +10,7 @@ more straightforward.
 ## The problem so far:
 The following image makes the problem explicit:
 
-![cl11010-1to35-failed](../figs/clump11010-frames1to35-iterfollowing-imopen.gif)
+![cl11010-1to35-failed](figs/clump11010-frames1to35-iterfollowing-imopen.gif)
 
 The code so far can handle easy clumps, but in some cases, the segmentation
 leaks and takes another cell. In this log (and `.m`) file(s) the priority
@@ -94,38 +94,38 @@ In this case, two non-overlapping cells were followed from `wuc=8002` to
 assess the different measurements described before. The cells assessed in this
 case are as follows:
 
-![non-overlapping-wuc8002-moving](../figs/clump8002-frames418to478.gif)
+![non-overlapping-wuc8002-moving](figs/clump8002-frames418to478.gif)
 
 #### Results
 The _anglegrams_ of both cells are also shown following that same evolution
 of frames.
 
-![anglegrams-wuc8002](../figs/anglegrams-clump8002-frames418to478.gif)
+![anglegrams-wuc8002](figs/anglegrams-clump8002-frames418to478.gif)
 
 Finally, the measurements with the `diff()` are shown below.
 
-![anglegrams-wuc8002](../figs/measurements-clump8002-frames418to478.png)
+![anglegrams-wuc8002](figs/measurements-clump8002-frames418to478.png)
 
 ### NON OVERLAPING EXAMPLE: `wuc=8002` in frames `386:416`
 In this case, two non-overlapping cells were followed from `wuc=8002` to
 assess the different measurements described before. The cells assessed in this
 case are as follows:
 
-![non-overlapping-wuc8002-moving](../figs/clump8002-frames386to416.gif)
+![non-overlapping-wuc8002-moving](figs/clump8002-frames386to416.gif)
 
 #### Results
 The _anglegrams_ of both cells are also shown following that same evolution
 of frames.
 
-![anglegrams-wuc8002](../figs/anglegrams-clump8002-frames386to416.gif)
+![anglegrams-wuc8002](figs/anglegrams-clump8002-frames386to416.gif)
 
 Finally, the measurements with the `diff()` are shown below.
 
-[**Cell 2**](../figs/measurements-clump8002-318to416frames-2.eps)
-![anglegrams-wuc8002-2](../figs/measurements-clump8002-318to416frames-2.png)
+[**Cell 2**](figs/measurements-clump8002-318to416frames-2.eps)
+![anglegrams-wuc8002-2](figs/measurements-clump8002-318to416frames-2.png)
 
-[**Cell 8**](../figs/measurements-clump8002-318to416frames-8.eps)
-![anglegrams-wuc8002-8](../figs/measurements-clump8002-318to416frames-8.png)
+[**Cell 8**](figs/measurements-clump8002-318to416frames-8.eps)
+![anglegrams-wuc8002-8](figs/measurements-clump8002-318to416frames-8.png)
 
 ## OVERLAPPING
 ### OVERLAPPING EXAMPLE: `wuc=8007` in frames `15:50`
@@ -134,21 +134,21 @@ assess the different measurements described before.
 **Overlapping begins in frame `19`.**
 The cells assessed in this case appear as follows:
 
-![overlapping-wuc8007-moving](../figs/clump8007-frames15to50.gif)
+![overlapping-wuc8007-moving](figs/clump8007-frames15to50.gif)
 
 #### Results
 The _anglegrams_ of both cells are also shown following that same evolution
 of frames.
 
-![anglegrams-wuc8007](../figs/anglegrams-clump8007-frames15to50.gif)
+![anglegrams-wuc8007](figs/anglegrams-clump8007-frames15to50.gif)
 
 Finally, the measurements with the `diff()` are shown below.
 
-[**Cell 7**](../figs/measurements-clump8007-15to50frames-7.eps)
-![anglegrams-wuc8007-7](../figs/measurements-clump8007-15to50frames-7.png)
+[**Cell 7**](figs/measurements-clump8007-15to50frames-7.eps)
+![anglegrams-wuc8007-7](figs/measurements-clump8007-15to50frames-7.png)
 
-[**Cell 8**](../figs/measurements-clump8007-15to50frames-8.eps)
-![anglegrams-wuc8007-8](../figs/measurements-clump8007-15to50frames-8.png)
+[**Cell 8**](figs/measurements-clump8007-15to50frames-8.eps)
+![anglegrams-wuc8007-8](figs/measurements-clump8007-15to50frames-8.png)
 
 ### OVERLAPPING EXAMPLE: `wuc=11010` in frames `1:70`
 Two overlapping cells were followed from `wuc=11010` to
@@ -156,21 +156,21 @@ assess the different measurements described before.
 **Overlapping begins in frame `2`.**
 The cells assessed in this case appear as follows:
 
-![overlapping-wuc11010-moving](../figs/clump11010-frames1to70.gif)
+![overlapping-wuc11010-moving](figs/clump11010-frames1to70.gif)
 
 #### Results
 The _anglegrams_ of both cells are also shown following that same evolution
 of frames.
 
-![anglegrams-wuc8007](../figs/anglegrams-clump11010-frames1to70.gif)
+![anglegrams-wuc8007](figs/anglegrams-clump11010-frames1to70.gif)
 
 Finally, the measurements with the `diff()` are shown below.
 
-[**Cell 10**](../figs/measurements-clump11010-1to70frames-10.eps)
-![anglegrams-wuc11010-10](../figs/measurements-clump11010-1to70frames-10.png)
+[**Cell 10**](figs/measurements-clump11010-1to70frames-10.eps)
+![anglegrams-wuc11010-10](figs/measurements-clump11010-1to70frames-10.png)
 
-[**Cell 11**](../figs/measurements-clump11010-1to70frames-11.eps)
-![anglegrams-wuc11010-11](../figs/measurements-clump11010-1to70frames-11.png)
+[**Cell 11**](figs/measurements-clump11010-1to70frames-11.eps)
+![anglegrams-wuc11010-11](figs/measurements-clump11010-1to70frames-11.png)
 
 ### A brief discussion
 It can be seen that the cells that appear _below_, that is cell `8` from

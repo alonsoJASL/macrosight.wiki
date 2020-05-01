@@ -8,7 +8,7 @@ qualitatively worse. Originally, the focus of this approach is to update
 the shape of the unknown frame at each point and take that information onto
 the next frame.
 
-![gif-of-single-cell](../figs/singlecellfollowing-activecontours-test.gif)
+![gif-of-single-cell](figs/singlecellfollowing-activecontours-test.gif)
 
 This initial test show promise, however, in this case, the known, `knownfr` and
 unknown `ukfr` were chosen based on leaps `tj = t0+jx`. A test trying to
@@ -85,7 +85,7 @@ until it overlaps, and then the algorithm is run on it.
 
 ## Updating to a new frame
 
-![update-flow-diagram](../figs/updateflow.png)
+![update-flow-diagram](figs/updateflow.png)
 
 ### Full workflow:
 
@@ -209,7 +209,7 @@ frame, as:
 |:---:|:---:|:---:|:---:|
 |Chan-Vese|50.00|2.00|-0.10|
 
-![iterative-following-single-cell](../figs/singlecell-iterative-follow.gif)
+![iterative-following-single-cell](figs/singlecell-iterative-follow.gif)
 
 It can be seen how the cells are followed successfully, which does not impress
 anyone, because of the initial positions of the cells.
@@ -220,7 +220,7 @@ clump `wuc=8002` is formed. It is a good initial example to try and lead up the
 following of a pair of cells that eventually clash into a clump, but then
 separate immediately on the next frame.
 
-![wuc8002-412to420-experiment](../figs/clump8002-frames412to420.gif)
+![wuc8002-412to420-experiment](figs/clump8002-frames412to420.gif)
 
 The parameters of the `activecontour` function were defined, for each
 frame, as:
@@ -231,7 +231,7 @@ frame, as:
 
 And the results:
 
-![wuc8002-412to420-results](../figs/clump8002-frames412to420-iterfollowing.gif)
+![wuc8002-412to420-results](figs/clump8002-frames412to420-iterfollowing.gif)
 
 This is a very easy clump, as it does not involve overlapping, however it shows
 the ability of the method to switch from analysing a frame with or without
@@ -241,7 +241,7 @@ clump.
 This is one of the hardest clumps, because the shapes overlap completely and
 the previous information is not enough to do anything.
 
-![cl11010-1to35-failed](../figs/clump11010-frames1to35-iterfollowing-imopen.gif)
+![cl11010-1to35-failed](figs/clump11010-frames1to35-iterfollowing-imopen.gif)
 
 This shows that the method should probably have some way of detecting these
 types of transitions. We could very easily detect when the wrong cell becomes
@@ -257,7 +257,7 @@ Not only disambiguate, but also setting the path for updating the `.mat` files
 that contain the segmentations. Solving this clump will lead into solving
 clump `8007`.
 
-![cl8007005-15to18-easyclump](../figs/clump8007005-frames15to18-iterfollowing.gif)
+![cl8007005-15to18-easyclump](figs/clump8007005-frames15to18-iterfollowing.gif)
 
 The following step from this is to **update** the information on `dataGL`
 to rid the clump.

@@ -106,31 +106,31 @@ somopt.gifname = [];
 |maxiter|alphazero|alphadtype|N0|ndtype|steptype|incr|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |100.00|0.13|none|5.00|exp2|intensity|1.00|
-![somcirc-ex1](../figs/cl8002-tr2-ukfr1-som-circ1.png)
+![somcirc-ex1](figs/cl8002-tr2-ukfr1-som-circ1.png)
 + Experiment 2
 
 |maxiter|alphazero|alphadtype|N0|ndtype|steptype|incr|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |100.00|0.25|none|5.00|exp2|intensity|1.00|
-![somcirc-ex1](../figs/cl8002-tr2-ukfr1-som-circ2.png)
+![somcirc-ex1](figs/cl8002-tr2-ukfr1-som-circ2.png)
 + Experiment 3
 
 |maxiter|alphazero|alphadtype|N0|ndtype|steptype|incr|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |1000.00|0.13|none|8.00|exp2|intensity|10.00|
-![somcirc-ex1](../figs/cl8002-tr2-ukfr1-som-circ3.png)
+![somcirc-ex1](figs/cl8002-tr2-ukfr1-som-circ3.png)
 + Experiment 4
 
 |maxiter|alphazero|alphadtype|N0|ndtype|steptype|incr|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |500.00|0.25|none|5.00|exp2|intensity|8.00|
-![somcirc-ex1](../figs/cl8002-tr2-ukfr1-som-circ4.png)
+![somcirc-ex1](figs/cl8002-tr2-ukfr1-som-circ4.png)
 + Experiment 5
 
 |maxiter|alphazero|alphadtype|N0|ndtype|steptype|incr|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |500.00|0.13|none|5.00|exp2|intensity|20.00|
-![somcirc-ex1](../figs/cl8002-tr2-ukfr1-som-circ5.png)
+![somcirc-ex1](figs/cl8002-tr2-ukfr1-som-circ5.png)
 
 
 ### Problems found (discussion)
@@ -171,19 +171,19 @@ The method and its parameters were tested on a single cell.
 |framesAhead|method|iter|smoothf|contractionbias|
 |:---:|:---:|:---:|:---:|:---:|
 |2.00|Chan-Vese|25.00|1.00|0.00|
-![ac-ex1](../figs/cl8002-tr2-ukfr1-ac1.png)
+![ac-ex1](figs/cl8002-tr2-ukfr1-ac1.png)
 +Experiment 2
 
 |framesAhead|method|iter|smoothf|contractionbias|
 |:---:|:---:|:---:|:---:|:---:|
 |8.00|Chan-Vese|25.00|1.00|0.00|
-![ac-ex2](../figs/cl8002-tr2-ukfr1-ac2.png)
+![ac-ex2](figs/cl8002-tr2-ukfr1-ac2.png)
 + Experiment 3
 
 |framesAhead|method|iter|smoothf|contractionbias|
 |:---:|:---:|:---:|:---:|:---:|
 |8.00|Chan-Vese|100.00|2.00|0.00|
-![ac-ex3](../figs/cl8002-tr2-ukfr1-ac3.png)
+![ac-ex3](figs/cl8002-tr2-ukfr1-ac3.png)
 
 ### Manual experiments on eight unknown frames
 The experiments presented are done by manually selecting the parameters of the
@@ -201,7 +201,7 @@ after the known frame `418`.
 |7.00|Chan-Vese|100.00|3.00|0.00|
 |8.00|Chan-Vese|100.00|3.00|0.00|
 
-![ac-1to8-exp](../figs/cl8002-tr2-ukfr_j1-j8_ac.png)
+![ac-1to8-exp](figs/cl8002-tr2-ukfr_j1-j8_ac.png)
 
 ### Manual experiments using a single set of parameters.
 
@@ -209,11 +209,11 @@ after the known frame `418`.
 |:---:|:---:|:---:|:---:|
 |Chan-Vese|100.00|2.00|0.00|
 
-![ac-1to8-smaeparams-exp](../figs/cl8002-tr2-ukfr_j1-j8_same-ac.png)
+![ac-1to8-smaeparams-exp](figs/cl8002-tr2-ukfr_j1-j8_same-ac.png)
 
 ### Experiments on further frames detected correctly
 Remember the graph presented before:
-![corr-vs-dist](../figs/cl8002-tr2-ukfr-corr-vs-d2og-otherframes.png)
+![corr-vs-dist](figs/cl8002-tr2-ukfr-corr-vs-d2og-otherframes.png)
 Now the experiment will be run on the frames `435:442` with the same
 parameters as before:
 
@@ -222,14 +222,14 @@ parameters as before:
 |Chan-Vese|100.00|2.00|0.00|
 
 The results are:
-![ac-17to24-sameparams-exp](../figs/cl8002-tr2-ukfr_j17-j24_same-ac.png)
+![ac-17to24-sameparams-exp](figs/cl8002-tr2-ukfr_j17-j24_same-ac.png)
 
 One can see in the larger frame leaps `jx>17` that the segmentation is
  qualitatively worse. Originally, the focus of this approach is to update
  the shape of the unknown frame at each point and take that information onto
  the next frame.
 
-![gif-of-single-cell](../figs/singlecellfollowing-activecontours-test.gif)
+![gif-of-single-cell](figs/singlecellfollowing-activecontours-test.gif)
 
 This initial test show promise, however, in this case, the known, `knownfr` and
 unknown `ukfr` were chosen based on leaps `tj = t0+jx`. A test trying to

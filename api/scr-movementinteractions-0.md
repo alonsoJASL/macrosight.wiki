@@ -27,7 +27,7 @@ Function [`plotframeandpoint.m`](../plotframeandpoint.m) was developed
 to show a frame, with the overlapping and non-overlapping cells, while
 displaying a set of points of interest.
 
-![visualisation-1](../figs/visualisation-log1.png)
+![visualisation-1](figs/visualisation-log1.png)
 
 In the figure, two frames of track `8` are shown; on the left, where the
 cell is on its own, and on the right some frames later when the cell is
@@ -47,19 +47,19 @@ in the sequence, and the progression of the cell as time passes. The
 velocity of the frame increases significantly after leaving the clump, then
 it appears to stop and then switches direction back up.
 
-![visualisation-2](../figs/visualisation-log2.png)
+![visualisation-2](figs/visualisation-log2.png)
 
 Following the path set out before, from frames `306:406`, the cell can be
 seen switching back to a different clump and then leaving it changing its
 original direction.
 
-![visualisation-3](../figs/visualisation-log3.png)
+![visualisation-3](figs/visualisation-log3.png)
 
 Both pictures include interesting cases for the analysis for that particular
 cell. More cases have been looked for, but other problems arise when doing
 so. The visualisation of the entire track segment can be seen below.
 
-![visualisation-4](../figs/visualisation-log4.gif)
+![visualisation-4](figs/visualisation-log4.gif)
 
 
 ### Velocity of nuclei inside and outside of clumps
@@ -94,21 +94,21 @@ the `finalLabel` next to each track. The colours represent the velocity
 of the macrophage at that frame.
 
 **MACROS1** dataset
-![visualisation-5-1](../figs/visualisation-macros1.gif)
+![visualisation-5-1](figs/visualisation-macros1.gif)
 
 **MACROS2** dataset
-![visualisation-5-2](../figs/visualisation-macros2.gif)
+![visualisation-5-2](figs/visualisation-macros2.gif)
 
 **MACROS2** _AN INTERESTING CASE_ is highlighted below, where two tracks
 interact various times and directions seem to change constantlty.
-![visualisation-5-2-1](../figs/visualisation-macros2-clump8007.gif)
+![visualisation-5-2-1](figs/visualisation-macros2-clump8007.gif)
 
 **MACROS3** dataset
-![visualisation-5-3](../figs/visualisation-macros3.gif)
+![visualisation-5-3](figs/visualisation-macros3.gif)
 
 # **MACROS2**: Example of change in direction
-![visualisation-6-1](../figs/visualisation-dirchange-1.gif)
-![visualisation-6-2](../figs/visualisation-dirchange-1-other.gif)
+![visualisation-6-1](figs/visualisation-dirchange-1.gif)
+![visualisation-6-2](figs/visualisation-dirchange-1-other.gif)
 
 ## Measurement options for the angle
-![visualisation-6-1-1](../figs/visualisation-changedir-2.png)
+![visualisation-6-1-1](figs/visualisation-changedir-2.png)
