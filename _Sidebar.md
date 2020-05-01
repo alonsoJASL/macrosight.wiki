@@ -1,11 +1,11 @@
 ### Table of contents
-+ [Home](./Home.md)
++ [Home](./Home)
 + Functions
-  + [myregionprops](./api/fn-myregionprops.md)
-  + [searchClumpOnFrame](./api/fn-searchClumpOnFrame.md)
-  + [tablecompressing](./api/fn-tablecompressing.md)
+  + [myregionprops](./api/fn-myregionprops)
+  + [searchClumpOnFrame](./api/fn-searchClumpOnFrame)
+  + [tablecompressing](./api/fn-tablecompressing)
 + Scripts
-  + [Shape evolution](./api/fn-singleanalysis.md)
-  + [Contact interactions](./api/fn-movementinteractions.md)
+  + [Shape evolution](./api/fn-singleanalysis)
+  + [Contact interactions](./api/fn-movementinteractions)
 + Developer log
-  + [Shape evolution](./logs/fn-shapeevolution-log.md)
+  + [Shape evolution](./logs/fn-shapeevolution-log)
